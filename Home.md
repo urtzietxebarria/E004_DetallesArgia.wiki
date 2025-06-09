@@ -7,4 +7,5 @@ Proyecto en fase incial para la creación de una tienda de regalos online que mo
 * c
 
 ## Historial de avances:
+[Avances](https://github.com/urtzietxebarria/E004_DetallesArgia/wiki/avances)
 
